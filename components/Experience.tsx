@@ -25,7 +25,7 @@ const jobs: Job[] = [
   {
     role: "ML / Computer Vision Engineer",
     company: "HEWTEC",
-    period: "2023 – 2024",
+    period: "2022 – 2025",
     description:
       "Pipelines de reconocimiento facial con YOLOv7 + redes siamesas, estimación de pose en tiempo real e integración con sistemas embebidos.",
     color: "#60a5fa",
@@ -33,7 +33,7 @@ const jobs: Job[] = [
   {
     role: "Backend Developer",
     company: "Freelance — Tarificador IPDR",
-    period: "2024",
+    period: "2025",
     description:
       "API FastAPI + MongoDB para procesamiento de archivos XML IPDR. Lógica de tarificación por planes y generación de reportes.",
     color: "#f472b6",
@@ -41,7 +41,7 @@ const jobs: Job[] = [
   {
     role: "Data & ML Engineer",
     company: "Proyectos de portafolio independientes",
-    period: "2024 – presente",
+    period: "2025 – presente",
     description:
       "Chicago Crimes Analytics y Call Quality Analyzer. Stack completo de data engineering y MLOps en producción.",
     color: "#34d399",

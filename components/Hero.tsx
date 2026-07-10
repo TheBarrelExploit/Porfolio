@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   IconBrandGithub,
@@ -255,24 +256,22 @@ export default function Hero() {
               width: "148px",
               height: "148px",
               borderRadius: "16px",
-              background:
-                "linear-gradient(135deg, rgba(217,119,6,0.18) 0%, rgba(217,119,6,0.04) 100%)",
+              overflow: "hidden",
               borderWidth: "1px",
               borderStyle: "solid",
               borderColor: "rgba(217,119,6,0.42)",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontFamily: "var(--font-sans)",
-              fontSize: "46px",
-              fontWeight: 700,
-              color: "var(--accent-light)",
-              letterSpacing: "-0.04em",
               boxShadow:
                 "0 0 0 1px rgba(217,119,6,0.1), 0 0 28px rgba(217,119,6,0.22), 0 8px 36px rgba(217,119,6,0.1), inset 0 1px 0 rgba(255,255,255,0.05)",
             }}
           >
-            AR
+            <Image
+              src="/foto.png"
+              alt="Denuar Andrés Ramos"
+              width={148}
+              height={148}
+              style={{ objectFit: "cover", width: "100%", height: "100%" }}
+              priority
+            />
           </div>
         </motion.div>
 

@@ -45,7 +45,7 @@ const projects: Project[] = [
     ],
     techs: ["Polars", "XGBoost GPU", "DuckDB", "MLflow", "Evidently", "Streamlit", "Modal"],
     repo: "https://github.com/TheBarrelExploit/chicago-crimes-analytics",
-    demo: "#",
+    demo: "https://chicago-crimes-analytics-dsq6ms6utvbspvxbzpqwmp.streamlit.app/",
   },
   {
     title: "Call Quality Analyzer",
@@ -55,7 +55,7 @@ const projects: Project[] = [
       "Transcribe audios de llamadas y las analiza con Gemini 2.5 Flash — detectando tono, cumplimiento de guión, sentimiento y métricas de calidad. Interfaz Streamlit con reporte descargable.",
     techs: ["Whisper", "Gemini 2.5", "Streamlit", "FastAPI"],
     repo: "https://github.com/TheBarrelExploit/call-quality-analyzer",
-    demo: "#",
+
   },
   {
     title: "Tarificador IPDR",
