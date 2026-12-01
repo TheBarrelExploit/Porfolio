@@ -1,21 +1,26 @@
-import NavBar from "@/components/Navbar";
+import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Stack from "@/components/Stack";
-import Projects from "@/components/Projects";
+import Results from "@/components/Results";
 import Experience from "@/components/Experience";
+import Projects from "@/components/Projects";
+import Stack from "@/components/Stack";
 import Contact from "@/components/Contact";
 
 export default function Home() {
   return (
-    <main>
-      <NavBar />
-      <Hero />
-      <About />
-      <Stack />
-      <Projects />
-      <Experience />
-      <Contact />
-    </main>
+    <>
+      <a href="#contenido" className="skip-link">
+        Saltar al contenido
+      </a>
+      <Header />
+      <main id="contenido">
+        <Hero />
+        <Results />
+        <Experience />
+        <Projects />
+        <Stack />
+        <Contact />
+      </main>
+    </>
   );
 }
