@@ -28,7 +28,7 @@ export default function Hero() {
         </h1>
 
         <p className="hero-lead">
-          Ingeniero electrónico con más de 2 años en ciencia de datos, machine learning e IA
+          Ingeniero electrónico con más de 3 años en ciencia de datos, machine learning e IA
           generativa. En HEWTEC trabajo en agentes de voz en tiempo real, RAG híbrido y visión por
           computador sobre Kubernetes, desde los datos hasta el despliegue.
         </p>
