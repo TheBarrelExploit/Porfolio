@@ -1,4 +1,4 @@
-// Contenido del portafolio. Fuente: CV (nov 2026). Editar aquí, no en los componentes.
+// Contenido del portafolio. Fuente: CV (dic 2026). Editar aquí, no en los componentes.
 
 export const profile = {
   name: "Denuar Andrés Ramos Lezama",
@@ -70,7 +70,7 @@ export const jobs: Job[] = [
     role: "Ingeniero de Datos & ML",
     company: "HEWTEC",
     detail: "Very High Technology for World SAS · Remoto",
-    period: "2022 — hoy",
+    period: "Ago 2023 — hoy",
     groups: [
       {
         title: "IA generativa y agentes",
@@ -109,14 +109,14 @@ export const jobs: Job[] = [
     },
   },
   {
-    role: "AI Intern",
-    company: "Euphoria-Net",
-    detail: "Remoto · 7 meses",
-    period: "2022",
+    role: "Ingeniero en formación (IA y datos)",
+    company: "HEWTEC",
+    detail: "Remoto",
+    period: "Abr 2022 — Jul 2023",
     groups: [
       {
         points: [
-          "Modelos de deep learning (CNN, RNN, redes siamesas) para texto, imágenes y audio, con 91% de accuracy.",
+          "Curso de IA y período de prueba: modelos de deep learning (CNN, RNN, redes siamesas) con 91% de accuracy.",
         ],
       },
     ],
@@ -138,7 +138,7 @@ export const projects: Project[] = [
   {
     title: "Chicago Crimes Analytics",
     kind: "Proyecto personal",
-    period: "2024 — hoy",
+    period: "2026",
     summary:
       "Modelo predictivo sobre 8.5M de crímenes históricos de Chicago. Pipeline con Polars y DuckDB, XGBoost en GPU con validación cruzada y Optuna, tracking en MLflow, monitoreo de drift con Evidently, despliegue en Modal y demo en Streamlit.",
     metrics: [
@@ -153,7 +153,7 @@ export const projects: Project[] = [
   {
     title: "Call Quality Analyzer",
     kind: "Prueba técnica / proyecto personal",
-    period: "2024",
+    period: "Sep 2025",
     summary:
       "Análisis de transcripciones de más de 50 llamadas con LLMs: pipeline Whisper → Gemini 2.5 Flash → Streamlit, con KPIs e histogramas. Ahorra más de 1 hora de revisión manual.",
     stack: ["Whisper", "Gemini 2.5 Flash", "Streamlit", "Python"],
@@ -162,7 +162,7 @@ export const projects: Project[] = [
   {
     title: "Riesgo de falla en transformadores (CENS)",
     kind: "Especialización · equipo de 3",
-    period: "2025",
+    period: "2026",
     summary:
       "Lideré el pipeline (Polars + DuckDB) y el modelo LightGBM + Optuna para estimar el riesgo de falla por transformador-mes (SAIDI/SAIFI) sobre 2.95M de registros.",
     metrics: [

@@ -14,7 +14,7 @@ export default function Experience() {
         </div>
 
         {jobs.map((job) => (
-          <article key={job.company} className="job">
+          <article key={`${job.company}-${job.period}`} className="job">
             <p className="job-period mono muted">{job.period}</p>
             <div>
               <header className="job-head">
